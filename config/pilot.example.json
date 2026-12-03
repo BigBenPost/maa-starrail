@@ -1,0 +1,10 @@
+{
+  "uid": "REPLACE_WITH_TEST_UID",
+  "hwnd": 0,
+  "executable": "C:/Games/StarRail/StarRail.exe",
+  "models": "models",
+  "artifacts": "../artifacts",
+  "isolated_desktop": false,
+  "budget_seconds": 90,
+  "mode": "standalone"
+}

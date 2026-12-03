@@ -1,0 +1,925 @@
+{
+  "ready-selected": {
+    "source": "explore/kitchen_step22.png",
+    "source_sha256": "8045b27c1955dc4b4867da06a041713f11a711a653e35ee5e08e37d54ac3c9c7",
+    "crop": [
+      740,
+      60,
+      220,
+      220
+    ],
+    "roi": [
+      740,
+      60,
+      220,
+      220
+    ],
+    "threshold": 0.93,
+    "template_sha256": "4145f913927e093dbb9cdbc5c4d8026e1264740f47bde80149944002cf217785"
+  },
+  "ready-button": {
+    "source": "explore/kitchen_step22.png",
+    "source_sha256": "8045b27c1955dc4b4867da06a041713f11a711a653e35ee5e08e37d54ac3c9c7",
+    "crop": [
+      770,
+      890,
+      380,
+      70
+    ],
+    "roi": [
+      770,
+      890,
+      380,
+      70
+    ],
+    "threshold": 0.93,
+    "template_sha256": "6061dcb86a1ed262f656cc8b77644dc8bbe826ae2bdcc8a1efecb25591afab4e"
+  },
+  "restock": {
+    "source": "explore/kitchen_step23.png",
+    "source_sha256": "d52c7df1aa208fcf4cf7bebc90f3d3adece8e09c58eebd15a94d0caa8cee9196",
+    "crop": [
+      1060,
+      610,
+      340,
+      70
+    ],
+    "roi": [
+      1060,
+      610,
+      340,
+      70
+    ],
+    "threshold": 0.93,
+    "template_sha256": "34ec9adae3552ced5523995ea0277c9fcbfc12534c8a81fe55d750732b52e25c"
+  },
+  "tofu": {
+    "source": "explore/kitchen_step24.png",
+    "source_sha256": "83b4f1041ad7750da5d5240f48914002d2132ce8415483f4be948c3d61ed36e7",
+    "crop": [
+      817,
+      674,
+      343,
+      69
+    ],
+    "roi": [
+      817,
+      674,
+      343,
+      69
+    ],
+    "threshold": 0.93,
+    "template_sha256": "a6f45a841f9beaea34ef5cce8c372f6f5e0381a04dc2375255e1b2b6dbb12d9f"
+  },
+  "make": {
+    "source": "explore/kitchen_step25.png",
+    "source_sha256": "e02302b2610d8450309ea199abadd93f7330cfe321d218464798e1318d2fedea",
+    "crop": [
+      1111,
+      626,
+      313,
+      39
+    ],
+    "roi": [
+      1111,
+      626,
+      313,
+      39
+    ],
+    "threshold": 0.93,
+    "template_sha256": "99458648dcf1b9bd57f13ebe8a65eb09ba0528c61f438d1d425c457bb3989c92"
+  },
+  "patience1": {
+    "source": "explore/kitchen_step26.png",
+    "source_sha256": "9cf20ee1d4056a82c16f0962d0f15df80ec3025c5356da7b4b919305f3d71269",
+    "crop": [
+      642,
+      572,
+      332,
+      40
+    ],
+    "roi": [
+      642,
+      572,
+      332,
+      40
+    ],
+    "threshold": 0.93,
+    "template_sha256": "f2cb691d9c481881dc54c43e1011a007ed85cd8d9b1605dbebd42ed77becac6d"
+  },
+  "patience2": {
+    "source": "explore/kitchen_step27.png",
+    "source_sha256": "21ec3e07e37c960dfb745adddc9e70c37314294c6aa5aab1f36773681f52e494",
+    "crop": [
+      632,
+      567,
+      347,
+      72
+    ],
+    "roi": [
+      632,
+      567,
+      347,
+      72
+    ],
+    "threshold": 0.93,
+    "template_sha256": "0d7bffc76f3cf1639ed94f3ce20912e54c5d860a900050b5f17701a4bed0d459"
+  },
+  "feed": {
+    "source": "explore/kitchen_step28.png",
+    "source_sha256": "d85c8f14ef0e4b2e95fc2ef406da2d510df8976d1acddbb2dcf44244971c7b7e",
+    "crop": [
+      1250,
+      854,
+      345,
+      75
+    ],
+    "roi": [
+      1250,
+      854,
+      345,
+      75
+    ],
+    "threshold": 0.93,
+    "template_sha256": "fb49aa4e526c379a832ff3a52c0cf70d850ece30ad71d47dc70a4a9d3c27c556"
+  },
+  "storageinfo": {
+    "source": "explore/kitchen_step29.png",
+    "source_sha256": "5f649ec9b230cb6175d8073ad44c8967bbc05e4e055593dad62e892f63252f6b",
+    "crop": [
+      740,
+      844,
+      348,
+      74
+    ],
+    "roi": [
+      740,
+      844,
+      348,
+      74
+    ],
+    "threshold": 0.93,
+    "template_sha256": "fabc6fef9da4adc34ac7976c040669122b6b54420a2087c1a33ec1e04145e8d6"
+  },
+  "store": {
+    "source": "explore/kitchen_step30.png",
+    "source_sha256": "33437d7ea34f5e121ac2a6ed936f7ef19ca83227e5908989399765f6127b0818",
+    "crop": [
+      795,
+      675,
+      380,
+      78
+    ],
+    "roi": [
+      795,
+      675,
+      380,
+      78
+    ],
+    "threshold": 0.93,
+    "template_sha256": "243201e50fdfed289cb2c09697dd019f0b8d4be4d666295f902ab1cd262b466a"
+  },
+  "slide1": {
+    "source": "explore/kitchen_step32.png",
+    "source_sha256": "9ed5104fa2b83cf3cf1d878cbb1711ae3b11bfceffcff7194038cbdaa3ff42b6",
+    "crop": [
+      560,
+      290,
+      790,
+      350
+    ],
+    "roi": [
+      560,
+      290,
+      790,
+      350
+    ],
+    "threshold": 0.93,
+    "template_sha256": "d878c6987d31321b12497c0b21b66c31d8f966fb3c1aed1efcb79002ab5b104b"
+  },
+  "slide2": {
+    "source": "explore/kitchen_step33.png",
+    "source_sha256": "84448cd670cc7ec86c896eb08eb922851b0f1f5210d7f8388fe524fc9cbe1f86",
+    "crop": [
+      560,
+      290,
+      790,
+      350
+    ],
+    "roi": [
+      560,
+      290,
+      790,
+      350
+    ],
+    "threshold": 0.93,
+    "template_sha256": "7de7c5c9860459bfc5830b6cb4725a175e0896d2e978d03af20d7406f1048772"
+  },
+  "slide3": {
+    "source": "explore/kitchen_step34.png",
+    "source_sha256": "bc528e68bdfa51e911255846bbcfc52d71fb08fedad31cac30948a1c32b55a42",
+    "crop": [
+      560,
+      290,
+      790,
+      350
+    ],
+    "roi": [
+      560,
+      290,
+      790,
+      350
+    ],
+    "threshold": 0.93,
+    "template_sha256": "7851f9a928b8af0c543d2453d2302fc705c96c2eb2e583929207350039c3dd8e"
+  },
+  "slide4": {
+    "source": "explore/kitchen_step35.png",
+    "source_sha256": "671721c94981d63c6b581d6f989202a5a4c6183156a6b1b07a38358d907decb6",
+    "crop": [
+      560,
+      290,
+      790,
+      350
+    ],
+    "roi": [
+      560,
+      290,
+      790,
+      350
+    ],
+    "threshold": 0.93,
+    "template_sha256": "d69a82916aae69d790634824ad93fefdc8b5f0e85c2b4d2f62a686f0aede1435"
+  },
+  "friend": {
+    "source": "explore/kitchen_step23.png",
+    "source_sha256": "d52c7df1aa208fcf4cf7bebc90f3d3adece8e09c58eebd15a94d0caa8cee9196",
+    "crop": [
+      840,
+      40,
+      250,
+      65
+    ],
+    "roi": [
+      840,
+      40,
+      250,
+      65
+    ],
+    "threshold": 0.93,
+    "template_sha256": "f78eefeeab38789c6575c9124c245b821e356f17c38dd48017d3e46065a3f2a1"
+  },
+  "slide-title": {
+    "source": "explore/kitchen_step32.png",
+    "source_sha256": "9ed5104fa2b83cf3cf1d878cbb1711ae3b11bfceffcff7194038cbdaa3ff42b6",
+    "crop": [
+      850,
+      205,
+      220,
+      38
+    ],
+    "roi": [
+      850,
+      205,
+      220,
+      38
+    ],
+    "threshold": 0.93,
+    "template_sha256": "5cecebdcd195f9c7e1cb6ac144050d4ea868f34c446b44d3adc8e74e8c702fb2"
+  },
+  "clock": {
+    "source": "audit-frames/frame_026_214237.png",
+    "source_sha256": "603039ada2b99831bef7ece6b9f7761e353aca4cf573e7b97747cb4876f66bd1",
+    "crop": [
+      841,
+      43,
+      55,
+      54
+    ],
+    "roi": [
+      830,
+      35,
+      75,
+      70
+    ],
+    "threshold": 0.8,
+    "template_sha256": "aaa7d760cfb5ee03e3f21b9fa198b5f4b32767ac9a1ff70e779002eb6294de9e",
+    "transform": {
+      "green_mask_circle": {
+        "center": [
+          31,
+          28
+        ],
+        "radius": 16,
+        "BGR": [
+          0,
+          255,
+          0
+        ]
+      }
+    }
+  },
+  "making-mode": {
+    "source": "audit-frames/frame_026_214237.png",
+    "source_sha256": "603039ada2b99831bef7ece6b9f7761e353aca4cf573e7b97747cb4876f66bd1",
+    "crop": [
+      1680,
+      538,
+      145,
+      44
+    ],
+    "roi": [
+      1670,
+      530,
+      175,
+      65
+    ],
+    "threshold": 0.8,
+    "template_sha256": "b9070716891114af7361a8721dd2118957febb6d2d026546bd0fa643d70067a4"
+  },
+  "product": {
+    "source": "audit-frames/frame_026_214237.png",
+    "source_sha256": "603039ada2b99831bef7ece6b9f7761e353aca4cf573e7b97747cb4876f66bd1",
+    "crop": [
+      604,
+      624,
+      185,
+      112
+    ],
+    "roi": [
+      560,
+      565,
+      720,
+      205
+    ],
+    "threshold": 0.93,
+    "template_sha256": "5fc8d99a69db2acbf278a6627844bee6156cf4f16f3a8e6550bdf08907354284"
+  },
+  "parfait-order": {
+    "source": "audit-frames/frame_026_214237.png",
+    "source_sha256": "603039ada2b99831bef7ece6b9f7761e353aca4cf573e7b97747cb4876f66bd1",
+    "crop": [
+      466,
+      247,
+      95,
+      75
+    ],
+    "roi": [
+      340,
+      205,
+      1495,
+      175
+    ],
+    "threshold": 0.93,
+    "template_sha256": "17352116a3c71c2561bbd939db43826bb5066f38f6c3073ad73e3afc36792803"
+  },
+  "tofu-order": {
+    "source": "audit-frames/frame_026_214237.png",
+    "source_sha256": "603039ada2b99831bef7ece6b9f7761e353aca4cf573e7b97747cb4876f66bd1",
+    "crop": [
+      486,
+      400,
+      44,
+      45
+    ],
+    "roi": [
+      340,
+      365,
+      1495,
+      125
+    ],
+    "threshold": 0.93,
+    "template_sha256": "2a24dce65cb457c8f31da677d49122f406410fb3ac14348c33ac18a254136a44"
+  },
+  "tofu-stock": {
+    "source": "explore/kitchen_step28.png",
+    "source_sha256": "d85c8f14ef0e4b2e95fc2ef406da2d510df8976d1acddbb2dcf44244971c7b7e",
+    "crop": [
+      1325,
+      659,
+      51,
+      48
+    ],
+    "roi": [
+      1290,
+      530,
+      265,
+      210
+    ],
+    "threshold": 0.86,
+    "template_sha256": "19d08686af853ccfd12a04646903802da51f9d81b306bfc3ec8eea4af28157e8"
+  },
+  "failed": {
+    "source": "tests/fixtures/step38.webp",
+    "source_sha256": "36d4b32177396c80f3b482a948c7cbd5c1960889e13caebb0cb87156daa0e0e7",
+    "crop": [
+      800,
+      80,
+      320,
+      70
+    ],
+    "roi": [
+      760,
+      65,
+      410,
+      100
+    ],
+    "threshold": 0.93,
+    "template_sha256": "abf5d6ef9eea8ee5e09f6ce42c593fc369fe4e05618071b54264215ab840effd"
+  },
+  "clock-yellow": {
+    "source": "audit-frames/frame_012_214205.png",
+    "source_sha256": "88e0db5938605d055a0e1f7c467b61957483ba17839aad7dd0b05de1023e6150",
+    "crop": [
+      841,
+      43,
+      55,
+      54
+    ],
+    "template_sha256": "c4056f12a98feddfd2f8eb1c835d295b5b1f212421bc63a03261482549d57af8",
+    "roi": [
+      830,
+      35,
+      75,
+      70
+    ],
+    "threshold": 0.8,
+    "transform": {
+      "green_mask_circle": {
+        "center": [
+          31,
+          28
+        ],
+        "radius": 16,
+        "BGR": [
+          0,
+          255,
+          0
+        ]
+      }
+    }
+  },
+  "parfait-order-small": {
+    "source": "audit-frames/frame_012_214205.png",
+    "source_sha256": "88e0db5938605d055a0e1f7c467b61957483ba17839aad7dd0b05de1023e6150",
+    "crop": [
+      849,
+      294,
+      76,
+      61
+    ],
+    "template_sha256": "068a8cd60c798e5f9efe9472440facd7577ecd3cfec025eda72a47994e4880f0",
+    "roi": [
+      340,
+      205,
+      1495,
+      175
+    ],
+    "threshold": 0.9
+  },
+  "tofu-order-small": {
+    "source": "audit-frames/frame_012_214205.png",
+    "source_sha256": "88e0db5938605d055a0e1f7c467b61957483ba17839aad7dd0b05de1023e6150",
+    "crop": [
+      864,
+      413,
+      34,
+      34
+    ],
+    "template_sha256": "b729abe1dbb6b8573d64ea453e132732781c0e16bc21ac5eb74ad4a61483f422",
+    "roi": [
+      340,
+      365,
+      1495,
+      125
+    ],
+    "threshold": 0.9
+  },
+  "remind": {
+    "source": "artifacts/runs/e745feb8621445daabe69e29218b0a7f/04a5b0339181438b9642f1acfd21cc01/post_stop.png",
+    "source_sha256": "2cc4e827df9c0cfa872002553277b8af59889e508c403724477e5999f48cd08f",
+    "crop": [
+      800,
+      225,
+      300,
+      80
+    ],
+    "roi": [
+      780,
+      205,
+      340,
+      120
+    ],
+    "threshold": 0.93,
+    "template_sha256": "b3e4d3e923ec6f059c21fb24351573c70d14b5b8c4bde786109a8b6f680509c8"
+  },
+  "victory": {
+    "source": "artifacts\\runs\\74573c2c8d3c4e0ea2ebc1eb66da09fa\\4631d9b4c60848aebe86c286cb6581c7\\post_stop.png",
+    "source_sha256": "e1d1a57ae1b33ffa126a290979bb8c68ef946785937fe40c8b167f26a30d7ffe",
+    "crop": [
+      800,
+      80,
+      320,
+      70
+    ],
+    "roi": [
+      760,
+      65,
+      410,
+      100
+    ],
+    "threshold": 0.93,
+    "template_sha256": "77f2c61e40ef05283ff60733ba3bd1db44c83de63f5b8f5dd7c9626de8784434"
+  },
+  "taiyaki_order": {
+    "source": "2-1 live preflight.png",
+    "crop_roi": [
+      1300,
+      400,
+      45,
+      45
+    ],
+    "roi": [
+      340,
+      365,
+      1495,
+      125
+    ],
+    "threshold": 0.88,
+    "template_sha256": "7936f8968d728853e0652d075ea7a6d75ad6f7b8e29654b437e8986536eed405"
+  },
+  "taiyaki_stock": {
+    "source": "2-1 live preflight.png",
+    "crop_roi": [
+      75,
+      615,
+      100,
+      70
+    ],
+    "roi": [
+      40,
+      600,
+      500,
+      110
+    ],
+    "threshold": 0.78,
+    "template_sha256": "a3bc4ddf602dea8d905b2de0e8db7cae3b79e5dd28f82f3d618e7fda1ea643e2"
+  },
+  "parfait-order-3box": {
+    "source": "2-4 live idle_probe.png",
+    "crop_roi": [
+      470,
+      295,
+      84,
+      66
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      240
+    ],
+    "threshold": 0.85,
+    "template_sha256": "34eb912fa4b6ffbb971d07f144985eff1fc9970bdd3f75dc3eefeb59d62ef5e4"
+  },
+  "doudoudou_order": {
+    "source": "3-1 live in_3_1_start.png",
+    "crop_roi": [
+      1280,
+      255,
+      85,
+      130
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      250
+    ],
+    "threshold": 0.85,
+    "template_sha256": "b46da5e2f5854446238cf272cfc31408ca6a3fd945e799c44508837660cd4479"
+  },
+  "doudoudou_product": {
+    "source": "3-1 live in_3_1_doudoudou_plated.png",
+    "crop_roi": [
+      595,
+      585,
+      165,
+      150
+    ],
+    "roi": [
+      560,
+      565,
+      720,
+      205
+    ],
+    "threshold": 0.7,
+    "template_sha256": "f751c7125747d325e05eadeb8432bd57de4e973b6f801d3a873e608012868896"
+  },
+  "qiuqiuqiu_order": {
+    "source": "3-1 live preflight.png",
+    "crop_roi": [
+      875,
+      255,
+      90,
+      115
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      250
+    ],
+    "threshold": 0.85,
+    "template_sha256": "78fc4dbc321d02464d7efc450a545e04a8a9fb1c5b25d199a30e685aa7e1dd37"
+  },
+  "yuyuyu_order": {
+    "source": "3-3 live a00964dbeb0e4072900053bda49b8790.png",
+    "crop_roi": [
+      870,
+      255,
+      85,
+      130
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      250
+    ],
+    "threshold": 0.85,
+    "template_sha256": "8d7123eeea9d321b6777554efc7971fd09553486287f1f0fb052bd200951af7d"
+  },
+  "yuyuyu_product": {
+    "source": "3-3 live 84b28664c3994baea433293de4a057c5.png",
+    "crop_roi": [
+      625,
+      575,
+      135,
+      115
+    ],
+    "roi": [
+      560,
+      520,
+      720,
+      220
+    ],
+    "threshold": 0.76,
+    "template_sha256": "6076b3c6723fcf20db6286ccc285158a68d288ab8d2820c5a011676e60547942"
+  },
+  "qiuqiuqiu_product": {
+    "source": "3-4 live baff6bad8c2f4b6e85818248dce7934d.png",
+    "crop_roi": [
+      645,
+      565,
+      100,
+      105
+    ],
+    "roi": [
+      560,
+      520,
+      720,
+      220
+    ],
+    "threshold": 0.58,
+    "template_sha256": "2016605aa6548a29a46eb72c4a4e828b257bfc888bd9c384ac7cf835b8c8f263"
+  },
+  "douyudou_order": {
+    "source": "3-3 live 84b28664c3994baea433293de4a057c5.png",
+    "crop_roi": [
+      465,
+      255,
+      85,
+      130
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      250
+    ],
+    "threshold": 0.85,
+    "template_sha256": "dc9920dce5bb08a88a4bddff2c39b5c3a01085f9fd2f399526e5d4f934bbef96"
+  },
+  "douyudou_product": {
+    "source": "3-4 live 3d14158ac5d4496094773f814a459893.png",
+    "crop_roi": [
+      845,
+      565,
+      125,
+      120
+    ],
+    "roi": [
+      560,
+      500,
+      720,
+      240
+    ],
+    "threshold": 0.72,
+    "template_sha256": "deefb0c5e88b14e93a707515fcf0ad20254ab268804985845a1c5f3a6a005f80"
+  },
+  "yuyuyu_order_2box": {
+    "source": "3-4 live baff6bad8c2f4b6e85818248dce7934d.png",
+    "crop_roi": [
+      1680,
+      338,
+      75,
+      100
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": 0.85,
+    "template_sha256": "b1c82e8b63c115ba15b2da6b7239609dc89077ff7916225a8974a8c3a2014484"
+  },
+  "doudoudou_order_2box": {
+    "source": "3-4 live 3d14158ac5d4496094773f814a459893.png",
+    "crop_roi": [
+      475,
+      205,
+      75,
+      100
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": 0.85,
+    "template_sha256": "537fed2bc6eca9b14543a7ffb7d15d3e271fb71688fc9adbc63f3f021d21c8c5"
+  },
+  "qiuqiuqiu_order_2box": {
+    "source": "3-4 live 3d14158ac5d4496094773f814a459893.png",
+    "crop_roi": [
+      475,
+      338,
+      75,
+      100
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": 0.85,
+    "template_sha256": "30e5b1d425f5118e28605c18ed491c37bf27abf4ca6ef0e251f6338dc1184d18"
+  },
+  "matabingdou_order": {
+    "source": "4-2 live 6fbfc676e7cf4514892eeb8b537275fb.jpg",
+    "crop_roi": [
+      1300,
+      248,
+      60,
+      87
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": 0.78,
+    "template_sha256": "ba830299595f6e1e820ee3ca1151f1d29e420ccd2ba29fff0e7c8283af29b305"
+  },
+  "matabingdou_order_2box": {
+    "source": "4-2 live aaa4359a9df54a7287b2f06c8f0e10bc.jpg",
+    "crop_roi": [
+      478,
+      335,
+      54,
+      83
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": 0.78,
+    "template_sha256": "75dcb9cf921951241bea4557e887ae33ce659c0f3443fbb1b13144a2b7ae5a56"
+  },
+  "matabingdou_product": {
+    "source": "4-1 live 50b874a1f8be49348cbdedfff770d107.jpg",
+    "crop_roi": [
+      675,
+      530,
+      70,
+      135
+    ],
+    "roi": [
+      560,
+      490,
+      720,
+      270
+    ],
+    "threshold": 0.75,
+    "template_sha256": "3da8fe45b17247146c98ae387f62446be6f1922dd2082bff001a7209c59918c3"
+  },
+  "matabingdou_product_s2": {
+    "source": "4-2 live aaa4359a9df54a7287b2f06c8f0e10bc.jpg",
+    "crop_roi": [
+      885,
+      525,
+      70,
+      135
+    ],
+    "roi": [
+      560,
+      490,
+      720,
+      270
+    ],
+    "threshold": 0.75,
+    "template_sha256": "e9412a73ff1ed9594e3776a076e5b28c93d9a2c4b7ae960afc3d24d1b78ab5df"
+  },
+  "fever_mode": {
+    "source": "4-2 live ff240ce43220495a9cdc2b575340194f.jpg",
+    "crop_roi": [
+      960,
+      120,
+      140,
+      35
+    ],
+    "roi": [
+      900,
+      105,
+      250,
+      65
+    ],
+    "threshold": 0.85,
+    "template_sha256": "339bc31f8035d5e6bf713dc06d91c2113ad9f2d7507881b8214ead275de879d8"
+  },
+  "strawberry_order": {
+    "source": "4-3 live 02457b2a79864a73ae3f6f53f66f3794.jpg",
+    "crop_roi": [
+      900,
+      265,
+      68,
+      105
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": 0.85,
+    "template_sha256": "60ea2127109c08569790c7b7c4404044220dd8c4d50b4dd08cf5f71c7763fab2"
+  },
+  "blueberry_order": {
+    "source": "4-3 live 02457b2a79864a73ae3f6f53f66f3794.jpg",
+    "crop_roi": [
+      1035,
+      265,
+      67,
+      105
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": 0.85,
+    "template_sha256": "0deb97c72ebcc9ea8723ce0d8b7e8c02f3b2f920c9e81f9f048f6efd3aed5b30"
+  },
+  "tofu_bowl_order": {
+    "source": "4-3 live 02457b2a79864a73ae3f6f53f66f3794.jpg",
+    "crop_roi": [
+      1162,
+      275,
+      106,
+      85
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": 0.85,
+    "template_sha256": "d0ceb4389db93ad3b2acb2364ffb4c974ac79c7227d94c791a20fcfd78a0c60c"
+  },
+  "douyudou_order_2box": {
+    "source": "4-1 live 72a6ddd0b89049f2b200fd799f94885a.jpg",
+    "crop_roi": [
+      1680,
+      205,
+      75,
+      100
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": 0.85,
+    "template_sha256": "cab1f9fc392ff390066b5f6e4a2a675578d014e4a16d6ec0d315a80ad604e215"
+  }
+}

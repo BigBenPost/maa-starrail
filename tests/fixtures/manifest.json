@@ -1,0 +1,498 @@
+{
+  "step1": {
+    "source": "explore/kitchen_step1.png",
+    "source_sha256": "16ecf952739f67c0838dafec1a7383a36277ef1053943319f3426faf9d806580",
+    "file": "step1.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step20": {
+    "source": "explore/kitchen_step20.png",
+    "source_sha256": "df04d0ed09ee171807cd1c0c335b970c9f42a30fc3fbe511c0518485aa6668b4",
+    "file": "step20.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step22": {
+    "source": "explore/kitchen_step22.png",
+    "source_sha256": "8045b27c1955dc4b4867da06a041713f11a711a653e35ee5e08e37d54ac3c9c7",
+    "file": "step22.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step23": {
+    "source": "explore/kitchen_step23.png",
+    "source_sha256": "d52c7df1aa208fcf4cf7bebc90f3d3adece8e09c58eebd15a94d0caa8cee9196",
+    "file": "step23.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step24": {
+    "source": "explore/kitchen_step24.png",
+    "source_sha256": "83b4f1041ad7750da5d5240f48914002d2132ce8415483f4be948c3d61ed36e7",
+    "file": "step24.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step25": {
+    "source": "explore/kitchen_step25.png",
+    "source_sha256": "e02302b2610d8450309ea199abadd93f7330cfe321d218464798e1318d2fedea",
+    "file": "step25.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step26": {
+    "source": "explore/kitchen_step26.png",
+    "source_sha256": "9cf20ee1d4056a82c16f0962d0f15df80ec3025c5356da7b4b919305f3d71269",
+    "file": "step26.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step27": {
+    "source": "explore/kitchen_step27.png",
+    "source_sha256": "21ec3e07e37c960dfb745adddc9e70c37314294c6aa5aab1f36773681f52e494",
+    "file": "step27.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step28": {
+    "source": "explore/kitchen_step28.png",
+    "source_sha256": "d85c8f14ef0e4b2e95fc2ef406da2d510df8976d1acddbb2dcf44244971c7b7e",
+    "file": "step28.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step29": {
+    "source": "explore/kitchen_step29.png",
+    "source_sha256": "5f649ec9b230cb6175d8073ad44c8967bbc05e4e055593dad62e892f63252f6b",
+    "file": "step29.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step30": {
+    "source": "explore/kitchen_step30.png",
+    "source_sha256": "33437d7ea34f5e121ac2a6ed936f7ef19ca83227e5908989399765f6127b0818",
+    "file": "step30.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step31": {
+    "source": "explore/kitchen_step31.png",
+    "source_sha256": "6a4ed66030f61e4ca94ec48da60e2f7ad6338394f16f2daad21d7c78889a38bb",
+    "file": "step31.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step32": {
+    "source": "explore/kitchen_step32.png",
+    "source_sha256": "9ed5104fa2b83cf3cf1d878cbb1711ae3b11bfceffcff7194038cbdaa3ff42b6",
+    "file": "step32.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step33": {
+    "source": "explore/kitchen_step33.png",
+    "source_sha256": "84448cd670cc7ec86c896eb08eb922851b0f1f5210d7f8388fe524fc9cbe1f86",
+    "file": "step33.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step34": {
+    "source": "explore/kitchen_step34.png",
+    "source_sha256": "bc528e68bdfa51e911255846bbcfc52d71fb08fedad31cac30948a1c32b55a42",
+    "file": "step34.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step35": {
+    "source": "explore/kitchen_step35.png",
+    "source_sha256": "671721c94981d63c6b581d6f989202a5a4c6183156a6b1b07a38358d907decb6",
+    "file": "step35.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step38": {
+    "source": "explore/kitchen_step38.png",
+    "source_sha256": "1ab01ff6076d57be66613e73fb5cc6029b51bc76a7ee5cddad5e1d30239b1613",
+    "file": "step38.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step42": {
+    "source": "explore/kitchen_step42.png",
+    "source_sha256": "1dcca580735bbe1c10bab20ea53249f8c2a33970ad1ee7e4f2c9225defaa4e4c",
+    "file": "step42.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step43": {
+    "source": "explore/kitchen_step43.png",
+    "source_sha256": "aca273e845609aed2f95d569a575af4819de3112ed632cb1bbec1045a9529113",
+    "file": "step43.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step44": {
+    "source": "explore/kitchen_step44.png",
+    "source_sha256": "c277ba2fda2a7a4d65a1962370d987b4397e703819ec9b5b6790cfbb4553c775",
+    "file": "step44.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step46": {
+    "source": "explore/kitchen_step46.png",
+    "source_sha256": "dd75eab96fb05d1f31158ae1ea6207c168a994d035d3555b3016aa1ba1e67792",
+    "file": "step46.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "step50": {
+    "source": "explore/kitchen_step50.png",
+    "source_sha256": "976e276b96ddd0a1fd5c8aac5dc1fe1a400635aac66ad5eee606a7e3d7ee6250",
+    "file": "step50.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "audit1": {
+    "source": "audit-frames/frame_001_214139.png",
+    "source_sha256": "f8da4b3ce5fa5dd62b177a2bc893c7a6bfd1618881b4e3b62ebf642effbfbf31",
+    "file": "audit1.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "audit5": {
+    "source": "audit-frames/frame_005_214148.png",
+    "source_sha256": "fc78cbfe300e472f23f48aa1549856a0e2a7d087538110edbf48cf5c5d6c24a9",
+    "file": "audit5.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "audit6": {
+    "source": "audit-frames/frame_006_214151.png",
+    "source_sha256": "025f93b2d9aeebb642a1ce7db9d816caf4e7c9ae55ffd7ae43ee0a377d919c68",
+    "file": "audit6.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "audit7": {
+    "source": "audit-frames/frame_007_214153.png",
+    "source_sha256": "07d62887202cf8108bf560b9ecd4610bc5110ed7068cccd39e10cb1d7b8e891d",
+    "file": "audit7.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "audit12": {
+    "source": "audit-frames/frame_012_214205.png",
+    "source_sha256": "88e0db5938605d055a0e1f7c467b61957483ba17839aad7dd0b05de1023e6150",
+    "file": "audit12.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "audit26": {
+    "source": "audit-frames/frame_026_214237.png",
+    "source_sha256": "603039ada2b99831bef7ece6b9f7761e353aca4cf573e7b97747cb4876f66bd1",
+    "file": "audit26.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "audit27": {
+    "source": "audit-frames/frame_027_214239.png",
+    "source_sha256": "7bb652e82d600facbeea2e1817a2a3840ca142ea691e05bf7cb0e39b5264a71f",
+    "file": "audit27.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "audit35": {
+    "source": "audit-frames/frame_035_214258.png",
+    "source_sha256": "cbaf16caf793aebc49ec7cc993e576bfd0ad04670f00540dd0f393e212b82b86",
+    "file": "audit35.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "audit38": {
+    "source": "audit-frames/frame_038_214305.png",
+    "source_sha256": "ef6eeb695ba19600dbc1234f953e2ed44e589a3758e5713a1fd42b219f59cbf7",
+    "file": "audit38.webp",
+    "redacted": [
+      0,
+      1030,
+      240,
+      50
+    ],
+    "encoding": "WebP quality=90",
+    "size": [
+      1920,
+      1080
+    ]
+  }
+}

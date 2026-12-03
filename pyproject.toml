@@ -1,0 +1,33 @@
+[project]
+name = "maa-starrail"
+version = "0.1.0"
+description = "Evidence-driven MaaFramework kitchen pilot for Star Rail"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "maafw==5.16.1",
+    "numpy>=2.2,<3",
+    "opencv-python>=4.11,<5",
+]
+
+[project.scripts]
+maa-starrail = "maa_starrail.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/maa_starrail"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<9",
+    "ruff>=0.11,<0.12",
+]

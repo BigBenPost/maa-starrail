@@ -1,0 +1,1280 @@
+{
+  "ReadySelected": {
+    "recognition": "TemplateMatch",
+    "template": "ready-selected.png",
+    "roi": [
+      740,
+      60,
+      220,
+      220
+    ],
+    "threshold": 0.93
+  },
+  "ReadyButton": {
+    "recognition": "TemplateMatch",
+    "template": "ready-button.png",
+    "roi": [
+      770,
+      890,
+      380,
+      70
+    ],
+    "threshold": 0.93
+  },
+  "RestockText": {
+    "recognition": "TemplateMatch",
+    "template": "restock.png",
+    "roi": [
+      1060,
+      610,
+      340,
+      70
+    ],
+    "threshold": 0.93
+  },
+  "TofuText": {
+    "recognition": "TemplateMatch",
+    "template": "tofu.png",
+    "roi": [
+      817,
+      674,
+      343,
+      69
+    ],
+    "threshold": 0.93
+  },
+  "MakeText": {
+    "recognition": "TemplateMatch",
+    "template": "make.png",
+    "roi": [
+      1090,
+      605,
+      355,
+      80
+    ],
+    "threshold": 0.93
+  },
+  "Patience1Text": {
+    "recognition": "TemplateMatch",
+    "template": "patience1.png",
+    "roi": [
+      642,
+      572,
+      332,
+      40
+    ],
+    "threshold": 0.93
+  },
+  "Patience2Text": {
+    "recognition": "TemplateMatch",
+    "template": "patience2.png",
+    "roi": [
+      632,
+      567,
+      347,
+      72
+    ],
+    "threshold": 0.93
+  },
+  "FeedText": {
+    "recognition": "TemplateMatch",
+    "template": "feed.png",
+    "roi": [
+      1250,
+      854,
+      345,
+      75
+    ],
+    "threshold": 0.93
+  },
+  "StorageInfoText": {
+    "recognition": "TemplateMatch",
+    "template": "storageinfo.png",
+    "roi": [
+      740,
+      844,
+      348,
+      74
+    ],
+    "threshold": 0.93
+  },
+  "StoreText": {
+    "recognition": "TemplateMatch",
+    "template": "store.png",
+    "roi": [
+      795,
+      675,
+      380,
+      78
+    ],
+    "threshold": 0.93
+  },
+  "Slide1Image": {
+    "recognition": "TemplateMatch",
+    "template": "slide1.png",
+    "roi": [
+      560,
+      290,
+      790,
+      350
+    ],
+    "threshold": 0.93
+  },
+  "Slide2Image": {
+    "recognition": "TemplateMatch",
+    "template": "slide2.png",
+    "roi": [
+      560,
+      290,
+      790,
+      350
+    ],
+    "threshold": 0.93
+  },
+  "Slide3Image": {
+    "recognition": "TemplateMatch",
+    "template": "slide3.png",
+    "roi": [
+      560,
+      290,
+      790,
+      350
+    ],
+    "threshold": 0.93
+  },
+  "Slide4Image": {
+    "recognition": "TemplateMatch",
+    "template": "slide4.png",
+    "roi": [
+      560,
+      290,
+      790,
+      350
+    ],
+    "threshold": 0.93
+  },
+  "Friend": {
+    "recognition": "TemplateMatch",
+    "template": "friend.png",
+    "roi": [
+      840,
+      40,
+      250,
+      65
+    ],
+    "threshold": 0.93
+  },
+  "SlideTitle": {
+    "recognition": "TemplateMatch",
+    "template": "slide-title.png",
+    "roi": [
+      850,
+      205,
+      220,
+      38
+    ],
+    "threshold": 0.93
+  },
+  "BusinessClock": {
+    "recognition": "TemplateMatch",
+    "template": [
+      "clock.png",
+      "clock-yellow.png"
+    ],
+    "roi": [
+      830,
+      35,
+      75,
+      70
+    ],
+    "threshold": [
+      0.8,
+      0.8
+    ],
+    "green_mask": true
+  },
+  "MakingMode": {
+    "recognition": "TemplateMatch",
+    "template": "making-mode.png",
+    "roi": [
+      1670,
+      530,
+      175,
+      65
+    ],
+    "threshold": 0.8
+  },
+  "Product": {
+    "recognition": "TemplateMatch",
+    "template": "product.png",
+    "roi": [
+      560,
+      565,
+      720,
+      205
+    ],
+    "threshold": 0.78
+  },
+  "ParfaitOrder": {
+    "recognition": "TemplateMatch",
+    "template": [
+      "parfait-order.png",
+      "parfait-order-small.png",
+      "parfait-order-3box.png"
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      240
+    ],
+    "threshold": [
+      0.82,
+      0.8,
+      0.85
+    ]
+  },
+  "TofuOrder": {
+    "recognition": "TemplateMatch",
+    "template": [
+      "tofu-order.png",
+      "tofu-order-small.png"
+    ],
+    "roi": [
+      340,
+      365,
+      1495,
+      125
+    ],
+    "threshold": [
+      0.93,
+      0.9
+    ]
+  },
+  "TofuStock": {
+    "recognition": "TemplateMatch",
+    "template": "tofu-stock.png",
+    "roi": [
+      1290,
+      530,
+      265,
+      210
+    ],
+    "threshold": 0.86
+  },
+  "TaiyakiOrder": {
+    "recognition": "TemplateMatch",
+    "template": "taiyaki_order.png",
+    "roi": [
+      340,
+      365,
+      1495,
+      125
+    ],
+    "threshold": 0.88
+  },
+  "TaiyakiStock": {
+    "recognition": "TemplateMatch",
+    "template": "taiyaki_stock.png",
+    "roi": [
+      40,
+      600,
+      500,
+      110
+    ],
+    "threshold": 0.72
+  },
+  "DoudoudouOrder": {
+    "recognition": "TemplateMatch",
+    "template": [
+      "doudoudou_order.png",
+      "doudoudou_order_2box.png"
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": [
+      0.85,
+      0.85
+    ]
+  },
+  "QiuqiuqiuOrder": {
+    "recognition": "TemplateMatch",
+    "template": [
+      "qiuqiuqiu_order.png",
+      "qiuqiuqiu_order_2box.png"
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": [
+      0.76,
+      0.76
+    ]
+  },
+  "YuyuyuOrder": {
+    "recognition": "TemplateMatch",
+    "template": [
+      "yuyuyu_order.png",
+      "yuyuyu_order_2box.png"
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": [
+      0.85,
+      0.85
+    ]
+  },
+  "DouyudouOrder": {
+    "recognition": "TemplateMatch",
+    "template": [
+      "douyudou_order.png",
+      "douyudou_order_2box.png"
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": [
+      0.85,
+      0.85
+    ]
+  },
+  "MatabingdouOrder": {
+    "recognition": "TemplateMatch",
+    "template": [
+      "matabingdou_order.png",
+      "matabingdou_order_2box.png"
+    ],
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": [
+      0.78,
+      0.82
+    ]
+  },
+  "MatabingdouProduct": {
+    "recognition": "TemplateMatch",
+    "template": [
+      "matabingdou_product.png",
+      "matabingdou_product_s2.png"
+    ],
+    "roi": [
+      560,
+      490,
+      720,
+      270
+    ],
+    "threshold": [
+      0.75,
+      0.75
+    ]
+  },
+  "FeverMode": {
+    "recognition": "TemplateMatch",
+    "template": "fever_mode.png",
+    "roi": [
+      900,
+      105,
+      250,
+      65
+    ],
+    "threshold": 0.85
+  },
+  "StrawberryOrder": {
+    "recognition": "TemplateMatch",
+    "template": "strawberry_order.png",
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": 0.85
+  },
+  "BlueberryOrder": {
+    "recognition": "TemplateMatch",
+    "template": "blueberry_order.png",
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": 0.85
+  },
+  "TofuBowlOrder": {
+    "recognition": "TemplateMatch",
+    "template": "tofu_bowl_order.png",
+    "roi": [
+      340,
+      140,
+      1495,
+      310
+    ],
+    "threshold": 0.85
+  },
+  "YuyuyuProduct": {
+    "recognition": "TemplateMatch",
+    "template": "yuyuyu_product.png",
+    "roi": [
+      560,
+      520,
+      720,
+      220
+    ],
+    "threshold": 0.76
+  },
+  "QiuqiuqiuProduct": {
+    "recognition": "TemplateMatch",
+    "template": "qiuqiuqiu_product.png",
+    "roi": [
+      560,
+      520,
+      720,
+      220
+    ],
+    "threshold": 0.42
+  },
+  "DouyudouProduct": {
+    "recognition": "TemplateMatch",
+    "template": "douyudou_product.png",
+    "roi": [
+      560,
+      500,
+      720,
+      240
+    ],
+    "threshold": 0.72
+  },
+  "DoudoudouProduct": {
+    "recognition": "TemplateMatch",
+    "template": "doudoudou_product.png",
+    "roi": [
+      560,
+      565,
+      720,
+      205
+    ],
+    "threshold": 0.7
+  },
+  "FailedTitle": {
+    "recognition": "TemplateMatch",
+    "template": "failed.png",
+    "roi": [
+      760,
+      65,
+      410,
+      100
+    ],
+    "threshold": 0.93
+  },
+  "VictoryTitle": {
+    "recognition": "TemplateMatch",
+    "template": "victory.png",
+    "roi": [
+      760,
+      65,
+      410,
+      100
+    ],
+    "threshold": 0.93
+  },
+  "Score": {
+    "recognition": "OCR",
+    "roi": [
+      1600,
+      38,
+      160,
+      55
+    ],
+    "expected": [
+      "^[0-9]{1,5}[/／1]?([1-9][0-9]{1,3}00|18888|400|800)$"
+    ],
+    "threshold": 0.78,
+    "only_rec": true
+  },
+  "Identity": {
+    "recognition": "OCR",
+    "roi": [
+      20,
+      1035,
+      205,
+      34
+    ],
+    "expected": [
+      "(?!)"
+    ],
+    "threshold": 0.9,
+    "only_rec": true
+  },
+  "SlideIdentity": {
+    "recognition": "And",
+    "all_of": [
+      "SlideTitle",
+      "Identity"
+    ]
+  },
+  "Entry": {
+    "recognition": "DirectHit",
+    "action": "DoNothing",
+    "next": [
+      "Ready11",
+      "Remind",
+      "Restock",
+      "Tofu",
+      "Make",
+      "Patience1",
+      "Patience2",
+      "Feed",
+      "StorageInfo",
+      "Store",
+      "Slide1",
+      "Slide2",
+      "Slide3",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 6000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 0
+  },
+  "Ready11Visual": {
+    "recognition": "And",
+    "all_of": [
+      "ReadySelected",
+      "ReadyButton"
+    ]
+  },
+  "Ready11": {
+    "recognition": "And",
+    "all_of": [
+      "Ready11Visual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "Click",
+      "target": [
+        960,
+        925
+      ]
+    },
+    "next": [
+      "Remind",
+      "Restock",
+      "Tofu",
+      "Make",
+      "Patience1",
+      "Patience2",
+      "Feed",
+      "StorageInfo",
+      "Store",
+      "Slide1",
+      "Slide2",
+      "Slide3",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  },
+  "RestockVisual": {
+    "recognition": "And",
+    "all_of": [
+      "Friend",
+      "RestockText"
+    ]
+  },
+  "Restock": {
+    "recognition": "And",
+    "all_of": [
+      "RestockVisual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "ClickKey",
+      "key": 82
+    },
+    "next": [
+      "Ready11",
+      "Tofu",
+      "Make",
+      "Patience1",
+      "Patience2",
+      "Feed",
+      "StorageInfo",
+      "Store",
+      "Slide1",
+      "Slide2",
+      "Slide3",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  },
+  "TofuVisual": {
+    "recognition": "And",
+    "all_of": [
+      "Friend",
+      "TofuText"
+    ]
+  },
+  "Tofu": {
+    "recognition": "And",
+    "all_of": [
+      "TofuVisual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "ClickKey",
+      "key": 69
+    },
+    "next": [
+      "Ready11",
+      "Restock",
+      "Make",
+      "Patience1",
+      "Patience2",
+      "Feed",
+      "StorageInfo",
+      "Store",
+      "Slide1",
+      "Slide2",
+      "Slide3",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  },
+  "MakeVisual": {
+    "recognition": "And",
+    "all_of": [
+      "Friend",
+      "MakeText"
+    ]
+  },
+  "Make": {
+    "recognition": "And",
+    "all_of": [
+      "MakeVisual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "ClickKey",
+      "key": 82
+    },
+    "next": [
+      "Ready11",
+      "Restock",
+      "Tofu",
+      "Patience1",
+      "Patience2",
+      "Feed",
+      "StorageInfo",
+      "Store",
+      "Slide1",
+      "Slide2",
+      "Slide3",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  },
+  "Patience1Visual": {
+    "recognition": "And",
+    "all_of": [
+      "Friend",
+      "Patience1Text"
+    ]
+  },
+  "Patience1": {
+    "recognition": "And",
+    "all_of": [
+      "Patience1Visual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "Click",
+      "target": [
+        807,
+        590
+      ]
+    },
+    "next": [
+      "Ready11",
+      "Restock",
+      "Tofu",
+      "Make",
+      "Patience2",
+      "Feed",
+      "StorageInfo",
+      "Store",
+      "Slide1",
+      "Slide2",
+      "Slide3",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  },
+  "Patience2Visual": {
+    "recognition": "And",
+    "all_of": [
+      "Friend",
+      "Patience2Text"
+    ]
+  },
+  "Patience2": {
+    "recognition": "And",
+    "all_of": [
+      "Patience2Visual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "Click",
+      "target": [
+        806,
+        600
+      ]
+    },
+    "next": [
+      "Ready11",
+      "Restock",
+      "Tofu",
+      "Make",
+      "Patience1",
+      "Feed",
+      "StorageInfo",
+      "Store",
+      "Slide1",
+      "Slide2",
+      "Slide3",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  },
+  "FeedVisual": {
+    "recognition": "And",
+    "all_of": [
+      "Friend",
+      "FeedText"
+    ]
+  },
+  "Feed": {
+    "recognition": "And",
+    "all_of": [
+      "FeedVisual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "Swipe",
+      "begin": [
+        1425,
+        675
+      ],
+      "end": [
+        702,
+        433
+      ],
+      "duration": 500
+    },
+    "next": [
+      "Ready11",
+      "Restock",
+      "Tofu",
+      "Make",
+      "Patience1",
+      "Patience2",
+      "StorageInfo",
+      "Store",
+      "Slide1",
+      "Slide2",
+      "Slide3",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  },
+  "StorageInfoVisual": {
+    "recognition": "And",
+    "all_of": [
+      "Friend",
+      "StorageInfoText"
+    ]
+  },
+  "StorageInfo": {
+    "recognition": "And",
+    "all_of": [
+      "StorageInfoVisual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "Click",
+      "target": [
+        910,
+        877
+      ]
+    },
+    "next": [
+      "Ready11",
+      "Restock",
+      "Tofu",
+      "Make",
+      "Patience1",
+      "Patience2",
+      "Feed",
+      "Store",
+      "Slide1",
+      "Slide2",
+      "Slide3",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  },
+  "StoreVisual": {
+    "recognition": "And",
+    "all_of": [
+      "Friend",
+      "StoreText"
+    ]
+  },
+  "Store": {
+    "recognition": "And",
+    "all_of": [
+      "StoreVisual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "Click",
+      "target": [
+        937,
+        872
+      ]
+    },
+    "next": [
+      "Ready11",
+      "Restock",
+      "Tofu",
+      "Make",
+      "Patience1",
+      "Patience2",
+      "Feed",
+      "StorageInfo",
+      "Slide1",
+      "Slide2",
+      "Slide3",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  },
+  "Slide1Visual": {
+    "recognition": "And",
+    "all_of": [
+      "SlideTitle",
+      "Slide1Image"
+    ]
+  },
+  "Slide1": {
+    "recognition": "And",
+    "all_of": [
+      "Slide1Visual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "Click",
+      "target": [
+        1840,
+        510
+      ]
+    },
+    "next": [
+      "Ready11",
+      "Restock",
+      "Tofu",
+      "Make",
+      "Patience1",
+      "Patience2",
+      "Feed",
+      "StorageInfo",
+      "Store",
+      "Slide2",
+      "Slide3",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  },
+  "Slide2Visual": {
+    "recognition": "And",
+    "all_of": [
+      "SlideTitle",
+      "Slide2Image"
+    ]
+  },
+  "Slide2": {
+    "recognition": "And",
+    "all_of": [
+      "Slide2Visual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "Click",
+      "target": [
+        1840,
+        510
+      ]
+    },
+    "next": [
+      "Ready11",
+      "Restock",
+      "Tofu",
+      "Make",
+      "Patience1",
+      "Patience2",
+      "Feed",
+      "StorageInfo",
+      "Store",
+      "Slide1",
+      "Slide3",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  },
+  "Slide3Visual": {
+    "recognition": "And",
+    "all_of": [
+      "SlideTitle",
+      "Slide3Image"
+    ]
+  },
+  "Slide3": {
+    "recognition": "And",
+    "all_of": [
+      "Slide3Visual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "Click",
+      "target": [
+        1840,
+        510
+      ]
+    },
+    "next": [
+      "Ready11",
+      "Restock",
+      "Tofu",
+      "Make",
+      "Patience1",
+      "Patience2",
+      "Feed",
+      "StorageInfo",
+      "Store",
+      "Slide1",
+      "Slide2",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  },
+  "Slide4Visual": {
+    "recognition": "And",
+    "all_of": [
+      "SlideTitle",
+      "Slide4Image"
+    ]
+  },
+  "Slide4": {
+    "recognition": "And",
+    "all_of": [
+      "Slide4Visual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "Click",
+      "target": [
+        960,
+        890
+      ]
+    },
+    "next": [
+      "Ready11",
+      "Restock",
+      "Tofu",
+      "Make",
+      "Patience1",
+      "Patience2",
+      "Feed",
+      "StorageInfo",
+      "Store",
+      "Slide1",
+      "Slide2",
+      "Slide3",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  },
+  "Business": {
+    "recognition": "Custom",
+    "custom_recognition": "Kitchen",
+    "action": "Custom",
+    "custom_action": "Serve",
+    "next": [
+      "ChallengeFailed",
+      "ChallengeVictory",
+      "Business"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 80,
+    "rate_limit": 80
+  },
+  "ChallengeVictory": {
+    "recognition": "And",
+    "all_of": [
+      "VictoryTitle",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "Terminal",
+    "custom_action_param": {
+      "outcome": "Succeeded",
+      "reason": "round_1_1_victory_confirmed"
+    },
+    "pre_delay": 0,
+    "post_delay": 0
+  },
+  "ChallengeFailed": {
+    "recognition": "And",
+    "all_of": [
+      "FailedTitle",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "Terminal",
+    "custom_action_param": {
+      "outcome": "Failed",
+      "reason": "challenge_failed"
+    },
+    "pre_delay": 0,
+    "post_delay": 0
+  },
+  "Unknown": {
+    "recognition": "DirectHit",
+    "action": "Custom",
+    "custom_action": "Terminal",
+    "custom_action_param": {
+      "outcome": "NeedsAgent",
+      "reason": "no_confirmed_transition"
+    },
+    "pre_delay": 0,
+    "post_delay": 0
+  },
+  "End": {
+    "recognition": "DirectHit",
+    "action": "DoNothing",
+    "pre_delay": 0,
+    "post_delay": 0
+  },
+  "RemindText": {
+    "recognition": "TemplateMatch",
+    "template": "remind.png",
+    "roi": [
+      780,
+      205,
+      340,
+      120
+    ],
+    "threshold": 0.93
+  },
+  "RemindVisual": {
+    "recognition": "And",
+    "all_of": [
+      "Friend",
+      "RemindText"
+    ]
+  },
+  "Remind": {
+    "recognition": "And",
+    "all_of": [
+      "RemindVisual",
+      "Identity"
+    ],
+    "action": "Custom",
+    "custom_action": "GuardedUI",
+    "custom_action_param": {
+      "action": "Click",
+      "target": [
+        950,
+        265
+      ]
+    },
+    "next": [
+      "Ready11",
+      "Restock",
+      "Tofu",
+      "Make",
+      "Patience1",
+      "Patience2",
+      "Feed",
+      "StorageInfo",
+      "Store",
+      "Slide1",
+      "Slide2",
+      "Slide3",
+      "Slide4",
+      "Business",
+      "ChallengeFailed"
+    ],
+    "timeout": 8000,
+    "on_error": [
+      "Unknown"
+    ],
+    "pre_delay": 0,
+    "post_delay": 100,
+    "rate_limit": 80
+  }
+}
